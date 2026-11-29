@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **The manifest records the pipeline pin it was pinned to.** 2026-11-28's `ci(build): pin the shared pipeline
+  to app-builder a1dfa12` changed `.github/workflows/build-apps.yml` without re-recording its blob, so the
+  `manifest` job has been red on `main` ever since with `committed-drift` on that one path — the gate working,
+  not the gate broken. The blob is re-recorded here as `canonical` (its class, not reclassified) with the
+  measured `--force` the tool asks for on a protected entry, after confirming the pin it carries —
+  `a1dfa124`, 2026-11-28T11:52Z — is a real `app-builder` commit on `main` that touches `build.yml`. Nothing
+  else in the file moved.
 - **The gate's own checks are tested, and the harness runs in CI.** `tools/manifest-gate.py` is what stops a
   drifting commit before a release, and its three failure modes — byte-identical files recorded with different
   provenance, a tracked file with no manifest entry, and a malformed `MANIFEST.json` — were only ever seen by
