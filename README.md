@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="dance-fight — A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track." width="100%">
+  <img src="assets/readme/card.svg" alt="dance-fight: A single-file browser rhythm game where every fight move is a dance move, driven by the beat grid of your own track." width="100%">
 </p>
 <!-- visual:end -->
 
