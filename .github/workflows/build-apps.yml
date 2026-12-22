@@ -54,7 +54,7 @@ jobs:
 
   app:
     needs: manifest
-    uses: drsamonline/app-builder/.github/workflows/build.yml@a1dfa124cbc55390598295a0c8be54dae33696c0   # was @main
+    uses: drsamonline/app-builder/.github/workflows/build.yml@f2365c4515688b1add80e47461c06f90e8671e32   # was @main
     with:
       app_name: dance-fight
       app_src: docs/play
