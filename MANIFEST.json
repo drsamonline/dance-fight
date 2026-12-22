@@ -3,10 +3,10 @@
   "locked": false,
   "files": {
     "README.md": {
-      "sha": "054c8352f8dab3ff64b3fd4ebaa936ac2a9129bd",
-      "producer": "agent",
+      "sha": "b14fe90d1f55fa9a2e25d0328579d6f9ba3ba21b",
+      "producer": "forge cycle 2026-12-22: README and its card were written by the app's delivery run and never recorded, so the gate went red on the first push",
       "class": "generated",
-      "at": "2026-11-28T02:09:50Z"
+      "at": "2026-12-22T06:42:23Z"
     },
     "docs/index.html": {
       "sha": "34f37e265d7b418d63721d38440038f01d2605f4",
@@ -301,7 +301,13 @@
       "producer": "agent",
       "class": "agent",
       "at": "2026-11-28T02:09:49Z"
+    },
+    "assets/readme/card.svg": {
+      "sha": "89c4800911805ff082e87aabc21754973c1f5f38",
+      "producer": "forge cycle 2026-12-22: README and its card were written by the app's delivery run and never recorded, so the gate went red on the first push",
+      "class": "generated",
+      "at": "2026-12-22T06:42:23Z"
     }
   },
-  "updated": "2026-12-01T12:46:58Z"
+  "updated": "2026-12-22T06:42:23Z"
 }
