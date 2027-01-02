@@ -9,10 +9,10 @@
       "at": "2026-11-28T02:09:50Z"
     },
     "docs/index.html": {
-      "sha": "34f37e265d7b418d63721d38440038f01d2605f4",
+      "sha": "b85059784944e1b39fa4c4be57b7bc065a04bf5f",
       "producer": "human",
-      "class": "hand",
-      "at": "2026-11-14T18:06:20Z"
+      "class": "agent",
+      "at": "2027-01-02T06:52:39Z"
     },
     "docs/play/index.html": {
       "sha": "b1a1876357846d95d00d1b8ec1740a94db2527c7",
@@ -301,7 +301,31 @@
       "producer": "agent",
       "class": "agent",
       "at": "2026-11-28T02:09:49Z"
+    },
+    "docs/assets/badge-license.svg": {
+      "class": "agent",
+      "sha": "31d94da19c72e41f7c9b69cb8dff3a919c084cbe",
+      "producer": "human",
+      "at": "2027-01-02T06:52:38Z"
+    },
+    "docs/assets/badge-version.svg": {
+      "class": "agent",
+      "sha": "10e2e97e2b3b5d3ff289e5d34d6676fef31152e1",
+      "producer": "human",
+      "at": "2027-01-02T06:52:38Z"
+    },
+    "docs/assets/badge-audio.svg": {
+      "class": "agent",
+      "sha": "5044a322e3ce067fc824050a9d74b6e2c761622c",
+      "producer": "human",
+      "at": "2027-01-02T06:52:38Z"
+    },
+    "docs/assets/badge-source.svg": {
+      "class": "agent",
+      "sha": "9e35e83f808c3413b6901c9bf5afad120573950c",
+      "producer": "human",
+      "at": "2027-01-02T06:52:39Z"
     }
   },
-  "updated": "2026-12-01T12:46:58Z"
+  "updated": "2027-01-02T06:52:39Z"
 }
